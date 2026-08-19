@@ -1,0 +1,13 @@
+# Backups & archives
+*.backup
+*.rar
+
+# Agent tooling / workspace files (not part of the site)
+.agents/
+design-system/
+skills-lock.json
+New Text Document.txt
+pictures/logo_original.jpg
+
+# Local Git
+.git/
